@@ -1,1 +1,39 @@
-{}
+{
+ "vtd": 1,
+ "gen": 1,
+ "codes": [],
+ "grants": [],
+ "roles": [
+  {
+   "id": "owner",
+   "name": "Owner",
+   "color": "f4c542"
+  },
+  {
+   "id": "co_owner",
+   "name": "Co-Owner",
+   "color": "ff9a3c"
+  },
+  {
+   "id": "admin",
+   "name": "Admin",
+   "color": "e5484d"
+  },
+  {
+   "id": "moderator",
+   "name": "Moderator",
+   "color": "4aa8ff"
+  },
+  {
+   "id": "helper",
+   "name": "Helper",
+   "color": "5ecb7a"
+  },
+  {
+   "id": "vip",
+   "name": "VIP",
+   "color": "c58bff"
+  }
+ ],
+ "members": []
+}
