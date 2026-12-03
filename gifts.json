@@ -8,12 +8,14 @@
    "id": "owner",
    "name": "Owner",
    "color": "f4c542",
+   "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
    "also": "admin"
   },
   {
    "id": "co_owner",
    "name": "Co-Owner",
    "color": "ff9a3c",
+   "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
    "also": "admin"
   },
   {
@@ -44,5 +46,14 @@
    "everyone": 99991231
   }
  ],
- "members": []
+ "members": [
+  {
+   "who": "65f867e87a17fbafbb9fc8b15d8689eeac36050e9710afb380f9a0df78008bda",
+   "role": "owner"
+  },
+  {
+   "who": "8b07813b13245d9df3cefff5e6870e9ebf61dfd786d4ad16fa5f87a6ebf1e796",
+   "role": "co_owner"
+  }
+ ]
 }
