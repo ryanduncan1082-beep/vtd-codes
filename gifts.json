@@ -7,17 +7,20 @@
   {
    "id": "owner",
    "name": "Owner",
-   "color": "f4c542"
+   "color": "f4c542",
+   "also": "admin"
   },
   {
    "id": "co_owner",
    "name": "Co-Owner",
-   "color": "ff9a3c"
+   "color": "ff9a3c",
+   "also": "admin"
   },
   {
    "id": "admin",
    "name": "Admin",
-   "color": "e5484d"
+   "color": "e5484d",
+   "also": "moderator"
   },
   {
    "id": "moderator",
@@ -33,6 +36,12 @@
    "id": "vip",
    "name": "VIP",
    "color": "c58bff"
+  },
+  {
+   "id": "beta_tester",
+   "name": "Beta Tester",
+   "color": "4fd6c4",
+   "everyone": 99991231
   }
  ],
  "members": []
