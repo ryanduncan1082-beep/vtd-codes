@@ -48,6 +48,11 @@
    "name": "Beta Tester",
    "color": "4fd6c4",
    "everyone": 99991231
+  },
+  {
+   "id": "npc",
+   "name": "NPC",
+   "color": "c9d1dc"
   }
  ],
  "members": [
@@ -58,6 +63,10 @@
   {
    "who": "8b07813b13245d9df3cefff5e6870e9ebf61dfd786d4ad16fa5f87a6ebf1e796",
    "role": "co_owner"
+  },
+  {
+   "who": "5fa3cb570fd5174b2c0ce49d69c8a5fc1e1a45b30cd22495c7517e14d00eedba",
+   "role": "npc"
   }
  ]
 }
