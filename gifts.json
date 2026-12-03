@@ -15,7 +15,7 @@
   {
    "id": "co_owner",
    "name": "Co-Owner",
-   "color": "ff9a3c",
+   "color": "ff9ec4",
    "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
    "also": "admin",
    "all": true,
