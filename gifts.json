@@ -9,14 +9,17 @@
    "name": "Owner",
    "color": "f4c542",
    "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
-   "also": "admin"
+   "also": "admin",
+   "all": true
   },
   {
    "id": "co_owner",
    "name": "Co-Owner",
    "color": "ff9a3c",
    "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
-   "also": "admin"
+   "also": "admin",
+   "all": true,
+   "styles": "cat"
   },
   {
    "id": "admin",
