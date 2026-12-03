@@ -10,7 +10,8 @@
    "color": "f4c542",
    "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
    "also": "admin",
-   "all": true
+   "all": true,
+   "styles": "star"
   },
   {
    "id": "co_owner",
