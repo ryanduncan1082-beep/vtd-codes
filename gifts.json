@@ -44,15 +44,17 @@
    "color": "c58bff"
   },
   {
+   "id": "npc",
+   "name": "NPC",
+   "color": "c9d1dc",
+   "styles": "frog",
+   "title": true
+  },
+  {
    "id": "beta_tester",
    "name": "Beta Tester",
    "color": "4fd6c4",
    "everyone": 99991231
-  },
-  {
-   "id": "npc",
-   "name": "NPC",
-   "color": "c9d1dc"
   }
  ],
  "members": [
