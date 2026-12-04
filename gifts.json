@@ -47,8 +47,7 @@
    "id": "npc",
    "name": "NPC",
    "color": "c9d1dc",
-   "styles": "frog",
-   "title": true
+   "styles": "frog"
   },
   {
    "id": "beta_tester",
