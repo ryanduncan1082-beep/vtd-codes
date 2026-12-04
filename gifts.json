@@ -1,7 +1,14 @@
 {
  "vtd": 1,
  "gen": 1,
- "codes": [],
+ "codes": [
+  {
+   "id": 0,
+   "hash": "f0ff483022092a12e865241542741d81c635adfd181064099045f280ed7c42b9",
+   "seeds": 300,
+   "endH": 17759231
+  }
+ ],
  "grants": [],
  "roles": [
   {
@@ -11,7 +18,8 @@
    "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
    "also": "admin",
    "all": true,
-   "styles": "star"
+   "styles": "star",
+   "jump": true
   },
   {
    "id": "co_owner",
@@ -20,7 +28,8 @@
    "keys": "patron,extra_plot,rings_a,rings_b,rings_c,garden_club,extra_bed",
    "also": "admin",
    "all": true,
-   "styles": "cat"
+   "styles": "cat",
+   "jump": true
   },
   {
    "id": "admin",
@@ -47,7 +56,9 @@
    "id": "npc",
    "name": "NPC",
    "color": "c9d1dc",
-   "styles": "frog"
+   "all": true,
+   "styles": "frog",
+   "jump": true
   },
   {
    "id": "beta_tester",
