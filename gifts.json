@@ -7,6 +7,12 @@
    "hash": "f0ff483022092a12e865241542741d81c635adfd181064099045f280ed7c42b9",
    "seeds": 300,
    "endH": 17759231
+  },
+  {
+   "id": 1,
+   "hash": "dd8808e3445862a9a6203edb81d8a265b3bcbfc3bae06748fa41191bc627b474",
+   "seeds": 300,
+   "until": 20261219
   }
  ],
  "grants": [],
